@@ -2,6 +2,8 @@
 
 Unofficial open-source Linux GTK3 desktop interface and standalone AppImage powered by [Llucs/odin4](https://github.com/Llucs/odin4) (`v7.3.1`, Apache-2.0).
 
+![Odin4 GUI](assets/screenshot.png)
+
 > **Disclaimer:** This project is an independent, unofficial open-source tool and is not affiliated with, endorsed by, or sponsored by Samsung Electronics.
 
 ## Features
