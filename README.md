@@ -1,10 +1,39 @@
-# Odin4 GUI (Linux)
+<div align="center">
 
-Unofficial open-source Linux GTK3 desktop interface and standalone AppImage powered by [Llucs/odin4](https://github.com/Llucs/odin4) (`v7.3.1`, Apache-2.0).
+<img src="assets/odin4-logo.png" alt="Odin4 GUI Logo" width="140" />
 
-![Odin4 GUI](assets/screenshot.png)
+# Odin4 GUI
+
+Native Linux GTK3 firmware flashing interface & standalone AppImage powered by [Llucs/odin4](https://github.com/Llucs/odin4)
+
+[![License](https://img.shields.io/github/license/gokayly/odin4-linux-gui?color=2563EB)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Linux%20x86__64%20%7C%20i686-2563EB)](#download)
+[![Package](https://img.shields.io/badge/package-AppImage-16A34A)](#download)
+[![UI](https://img.shields.io/badge/UI-GTK3-2563EB)](#features)
+[![Language](https://img.shields.io/badge/language-C%20%2F%20C%2B%2B-00599C)](#building-from-source)
+[![Release](https://img.shields.io/github/v/release/gokayly/odin4-linux-gui?color=2563EB)](https://github.com/gokayly/odin4-linux-gui/releases/latest)
+[![Release Date](https://img.shields.io/github/release-date/gokayly/odin4-linux-gui?color=16A34A)](https://github.com/gokayly/odin4-linux-gui/releases/latest)
+
+[![GitHub Stars](https://img.shields.io/github/stars/gokayly/odin4-linux-gui?style=social)](https://github.com/gokayly/odin4-linux-gui/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/gokayly/odin4-linux-gui/total?color=16A34A)](https://github.com/gokayly/odin4-linux-gui/releases)
+[![Repo Size](https://img.shields.io/github/repo-size/gokayly/odin4-linux-gui?color=2563EB)](https://github.com/gokayly/odin4-linux-gui)
+
+<br />
+
+<img src="assets/screenshot.png" alt="Odin4 GUI Screenshot" width="760" />
+
+</div>
 
 > **Disclaimer:** This project is an independent, unofficial open-source tool and is not affiliated with, endorsed by, or sponsored by Samsung Electronics.
+
+## Download
+
+Grab the latest standalone AppImage from the [Releases](https://github.com/gokayly/odin4-linux-gui/releases/latest) page:
+
+- **64-bit Linux (`x86_64`):** `Odin4-7.3.1-x86_64.AppImage`
+- **32-bit Linux (`i686`):** `Odin4-7.3.1-i686.AppImage`
+
+Requires Linux with **GLIBC 2.38+** (Ubuntu 24.04+, Linux Mint 22+, Debian 13+, Fedora 39+, Arch, Manjaro, openSUSE).
 
 ## Features
 
@@ -36,7 +65,7 @@ CLI mode:
 
 ## Linux USB Permissions (`udev`)
 
-Install the udev rule so non-root users can access Samsung Download Mode devices and prevent `ModemManager` interference:
+Click **Options → USB Rules** inside the app, or install manually:
 
 ```bash
 sudo cp vendor/odin4/udev/60-odin4.rules /etc/udev/rules.d/60-odin4.rules
@@ -56,4 +85,4 @@ cmake --build build/release --parallel
 
 ## License
 
-Powered by [Llucs/odin4](https://github.com/Llucs/odin4) under the Apache License 2.0.
+Powered by [Llucs/odin4](https://github.com/Llucs/odin4) under the [Apache License 2.0](LICENSE).
