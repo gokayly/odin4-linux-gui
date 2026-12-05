@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Odin4
+GenericName=Samsung Firmware Flasher
+Comment=Simple native Linux GUI for Llucs/odin4 Samsung Download Mode flashing utility
+Exec=odin4-studio %F
+Icon=odin4
+Terminal=false
+Categories=Utility;
+Keywords=samsung;odin;odin4;firmware;flash;android;thor;pit;
+StartupWMClass=odin4-studio
+X-AppImage-Version=7.3.1

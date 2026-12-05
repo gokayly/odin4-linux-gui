@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.odin4studio.app</id>
+  <name>Odin4</name>
+  <summary>Unofficial open-source Linux GUI for Llucs/odin4</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <description>
+    <p>
+      Unofficial native Linux GTK3 desktop interface for the open-source Llucs/odin4
+      Thor USB protocol engine to validate and flash Samsung Download Mode firmware
+      packages (.tar and .tar.md5). Not affiliated with or endorsed by Samsung Electronics.
+    </p>
+    <ul>
+      <li>Automatic Samsung Download Mode USB detection and udev rule setup</li>
+      <li>BL, AP, CP, CSC/HOME_CSC, and USERDATA slots with drag-and-drop</li>
+      <li>Built-in dry-run validation, live progress bar, and PIT inspector</li>
+      <li>Available for Linux x86_64 (64-bit) and i686 (32-bit) as standalone AppImages</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">odin4-studio.desktop</launchable>
+  <url type="homepage">https://github.com/Llucs/odin4</url>
+  <releases>
+    <release version="7.3.1" date="2026-12-05"/>
+  </releases>
+</component>

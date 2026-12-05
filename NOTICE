@@ -1,0 +1,15 @@
+Odin4 GUI (Linux)
+By gokayly
+
+This project builds on and includes modified source code from:
+- Llucs/odin4 (Copyright 2026 Llucs, Apache License 2.0)
+  https://github.com/Llucs/odin4
+
+Third-party components:
+- GTK 3 (LGPL-2.1)
+- libusb (LGPL-2.1)
+- Crypto++ (Boost Software License 1.0)
+- LZ4 (BSD-2-Clause)
+- AppImage Type 2 Runtime (MIT)
+
+Unofficial open-source tool. Not affiliated with or endorsed by Samsung Electronics.
